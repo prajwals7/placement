@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: var(--body-size);
+    line-height: var(--line-height-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-serif);
+    line-height: var(--line-height-heading);
+    font-weight: 700;
+}
+
+/* LAYOUT STRUCTURE */
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* TOP BAR */
+.top-bar {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--s-40);
+    border-bottom: 1px solid var(--border-color);
+    background: white;
+    z-index: 100;
+}
+
+.top-bar-left {
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.top-bar-center {
+    font-size: var(--small-size);
+    color: var(--text-secondary);
+}
+
+.top-bar-right .badge {
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 500;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+}
+
+/* CONTEXT HEADER */
+.context-header {
+    padding: var(--s-64) var(--s-40) var(--s-40);
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.context-header h1 {
+    font-size: var(--h1-size);
+    margin-bottom: var(--s-16);
+}
+
+.context-header p {
+    color: var(--text-secondary);
+    max-width: 720px;
+}
+
+/* MAIN CONTENT AREA */
+.main-layout {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 var(--s-40);
+    gap: var(--s-40);
+}
+
+.primary-workspace {
+    flex: 0 0 70%;
+    overflow-y: auto;
+    padding-bottom: 120px;
+}
+
+.secondary-panel {
+    flex: 0 0 calc(30% - var(--s-40));
+    overflow-y: auto;
+    padding-bottom: 120px;
+}
+
+/* COMPONENTS */
+
+.card {
+    background: white;
+    border: 1px solid var(--border-color);
+    padding: var(--s-24);
+    border-radius: var(--radius);
+    margin-bottom: var(--s-24);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--accent-hover);
+}
+
+.btn-secondary {
+    background: transparent;
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+    background: var(--bg-color);
+}
+
+/* PROOF FOOTER */
+.proof-footer {
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    border-top: 1px solid var(--border-color);
+    padding: var(--s-16) var(--s-40);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--s-40);
+    z-index: 200;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: var(--s-8);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.checklist-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--border-color);
+    accent-color: var(--accent);
+}
+
+/* UTILITIES */
+.max-text-width {
+    max-width: 720px;
+}
+
+.mb-8 {
+    margin-bottom: var(--s-8);
+}
+
+.mb-16 {
+    margin-bottom: var(--s-16);
+}
+
+.mb-24 {
+    margin-bottom: var(--s-24);
+}
+
+.mb-40 {
+    margin-bottom: var(--s-40);
+}

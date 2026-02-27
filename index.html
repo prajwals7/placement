@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodNest Premium Build System</title>
+    <link rel="stylesheet" href="tokens.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- TOP BAR -->
+        <header class="top-bar">
+            <div class="top-bar-left">
+                KODNEST PREMIUM BUILD SYSTEM
+            </div>
+            <div class="top-bar-center">
+                Step 1 / 8
+            </div>
+            <div class="top-bar-right">
+                <span class="badge">In Progress</span>
+            </div>
+        </header>
+
+        <!-- CONTEXT HEADER -->
+        <section class="context-header">
+            <h1>Architecture Design</h1>
+            <p>Define the core structural patterns and data flow for your enterprise application. This phase ensures long-term scalability and maintenance confidence.</p>
+        </section>
+
+        <!-- MAIN LAYOUT -->
+        <main class="main-layout">
+            <!-- PRIMARY WORKSPACE -->
+            <div class="primary-workspace">
+                <div class="card">
+                    <h2 class="mb-16">System Components</h2>
+                    <p class="mb-24">Select the foundational modules required for this build. Each selection will influence the prompt generation in the secondary panel.</p>
+                    
+                    <div style="display: grid; gap: var(--s-16);">
+                        <div class="checklist-item">
+                            <input type="checkbox" id="auth">
+                            <label for="auth">Authentication & Identity Management</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="db">
+                            <label for="db">Relational Database Schema (PostgreSQL)</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="api">
+                            <label for="api">RESTful API Layer (Node.js/Express)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 class="mb-16">Interaction Rules</h2>
+                    <p>Standardized transitions (150-200ms) with no bounce effect for a calm user experience.</p>
+                </div>
+            </div>
+
+            <!-- SECONDARY PANEL -->
+            <aside class="secondary-panel">
+                <div class="card">
+                    <h3 class="mb-16">Step Explanation</h3>
+                    <p style="font-size: 14px; color: var(--text-secondary);" class="mb-16">
+                        This step establishes the technical baseline. Follow the generated prompt to initialize your environment with the correct configuration.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3 class="mb-16">Copyable Prompt</h3>
+                    <div style="background: var(--bg-color); padding: var(--s-16); border-radius: var(--radius); font-family: monospace; font-size: 13px; margin-bottom: var(--s-16);">
+                        Initialize build system with deep red accent (#8B0000) and serif headings...
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+                        <button class="btn btn-primary">Build in Lovable</button>
+                        <button class="btn btn-secondary">Copy Prompt</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- PROOF FOOTER -->
+        <footer class="proof-footer">
+            <div class="checklist-item">
+                <input type="checkbox" id="ui-built">
+                <label for="ui-built">UI Built</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="logic-working">
+                <label for="logic-working">Logic Working</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="test-passed">
+                <label for="test-passed">Test Passed</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="deployed">
+                <label for="deployed">Deployed</label>
+            </div>
+            <button class="btn btn-primary" style="padding: 8px 16px; font-size: 14px; margin-left: var(--s-40);">Ship Build</button>
+        </footer>
+    </div>
+</body>
+</html>
